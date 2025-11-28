@@ -249,7 +249,7 @@ valid = totp.verify("123456")
 This project may include generated example code or documentation written with the help of AI tools. Review and audit any generated code before deploying.
 
 ---
-## 🎥 Demo
+## 🎥 Demo 📸
 
 [![Watch the demo](https://img.youtube.com/vi/-8jv_knoUHM/maxresdefault.jpg)](https://youtu.be/-8jv_knoUHM)
 
@@ -273,5 +273,7 @@ Please include tests and update documentation where applicable.
 If you need help, or want me to generate example backend source files (e.g., `main.py`, `models.py`, `auth.py`) or a sample Vue frontend, tell me which files you want and I'll create them.
 
 ---
-
+## 📜 **STATUS** | COMPLETE
+- Credit: [kole vikas](https://github.com/GHOSTs-OCTOPUS)
+- Last Edited on: 28/11/2025.
 
